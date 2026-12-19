@@ -165,7 +165,7 @@ export function RecruitmentDashboard() {
   };
 
   return (
-    <div className="flex min-h-screen bg-slate-50 text-slate-900">
+    <div className="flex min-h-screen bg-[#f6f7f9] text-slate-900">
       <Sidebar
         activeItem="dashboard"
         isOpen={sidebarOpen}
@@ -198,21 +198,21 @@ export function RecruitmentDashboard() {
           {/* Welcome & workflow introduction */}
           <section
             aria-labelledby="welcome-heading"
-            className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8"
+            className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_1px_2px_rgba(15,23,42,0.04)] sm:p-8"
           >
             <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
               <div className="max-w-2xl">
-                <div className="inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-700">
+                <div className="inline-flex items-center gap-2 rounded-full border border-indigo-200/80 bg-indigo-50/80 px-3 py-1 text-[11px] font-semibold tracking-wide text-indigo-700">
                   <BarChart3 className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Explainable AI Hiring Workflow</span>
                 </div>
                 <h2
                   id="welcome-heading"
-                  className="mt-4 text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl"
+                  className="mt-4 text-2xl font-semibold tracking-tight text-slate-950 sm:text-[26px]"
                 >
                   Welcome to HireMind AI
                 </h2>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">
                   Streamline initial resume screening without sacrificing
                   transparency. Analyze any job description, extract verified
                   candidate details from PDF or DOCX resumes, and review ranked
@@ -224,7 +224,7 @@ export function RecruitmentDashboard() {
                 <button
                   type="button"
                   onClick={handleStartRecruitment}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 text-sm font-medium text-white shadow-xs transition-colors hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-2.5 text-sm font-medium text-white shadow-xs transition-all hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:w-auto"
                 >
                   <span>Start Recruitment</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -233,24 +233,24 @@ export function RecruitmentDashboard() {
             </div>
 
             {/* Three workflow steps */}
-            <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div className="mt-7 grid grid-cols-1 gap-4 md:grid-cols-3">
               {WORKFLOW_STEPS.map(({ step, title, description, icon: Icon }) => (
                 <article
                   key={step}
-                  className="flex flex-col rounded-xl border border-slate-200 bg-slate-50/70 p-5"
+                  className="flex flex-col rounded-xl border border-slate-200/80 bg-slate-50/60 p-5 transition-colors hover:border-indigo-200/80 hover:bg-white"
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-indigo-600">
-                      <Icon className="h-5 w-5" aria-hidden="true" />
+                    <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200/90 bg-white text-indigo-600 shadow-[0_1px_2px_rgba(15,23,42,0.03)]">
+                      <Icon className="h-[18px] w-[18px]" aria-hidden="true" />
                     </div>
-                    <span className="rounded-md bg-white px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-slate-500 ring-1 ring-slate-200">
+                    <span className="rounded-md bg-white px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500 ring-1 ring-slate-200/90">
                       {step}
                     </span>
                   </div>
-                  <h3 className="mt-4 text-sm font-semibold text-slate-900">
+                  <h3 className="mt-4 text-sm font-semibold text-slate-950">
                     {title}
                   </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+                  <p className="mt-1.5 text-[13px] leading-relaxed text-slate-600">
                     {description}
                   </p>
                 </article>
