@@ -18,10 +18,11 @@ class Settings(BaseSettings):
     environment: str = "development"
     debug: bool = True
 
-    # Allowed frontend origins for local development (CORS)
+    # Allowed frontend origins (local development and production CORS)
     cors_origins: List[str] = [
         "http://localhost:3000",
         "http://127.0.0.1:3000",
+        "https://hiremind-ai-vikkicit-2026.vercel.app",
     ]
 
     # Gemini AI configuration (load values from environment / backend/.env)
